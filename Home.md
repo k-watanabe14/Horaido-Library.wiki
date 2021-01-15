@@ -1,4 +1,4 @@
-Welcome to the Horaido wiki!
+Welcome to the Horaido Library wiki!
 
-## Contribution
+## :clap: Contribution
 Please read how to contribute if you would like to contribute to the Model Garden.
